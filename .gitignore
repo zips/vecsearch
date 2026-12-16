@@ -1,0 +1,4 @@
+/vecsearch
+/test_bin
+*.o
+*.f32
